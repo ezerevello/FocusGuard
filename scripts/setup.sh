@@ -93,12 +93,12 @@ else
   exit 1
 fi
 
-info "Opening http://localhost:$PORT ..."
-xdg-open "http://localhost:$PORT" >/dev/null 2>&1 || true
+info "Opening http://focus.local ..."
+xdg-open "http://focus.local" >/dev/null 2>&1 || true
 
 cat <<EOF
 
-$(bold "Web UI:")      http://localhost:$PORT
+$(bold "Web UI:")      http://focus.local
 $(bold "Logs:")        sudo journalctl -u focusguard -f
 $(bold "Stop:")        sudo systemctl stop focusguard
 $(bold "Uninstall:")   ./scripts/setup.sh --uninstall

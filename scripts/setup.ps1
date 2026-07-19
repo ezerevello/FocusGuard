@@ -97,7 +97,7 @@ Start-Sleep -Seconds 1
 
 Write-Bold "Done. FocusGuard is running."
 Write-Host ""
-Write-Host "  Web UI:      http://localhost:$Port"
+Write-Host "  Web UI:      http://focus.local"
 Write-Host "  Uninstall:   .\scripts\setup.ps1 -Uninstall"
 Write-Host ""
 Write-Host "  Note: Windows SmartScreen may warn you that the .exe is unsigned" -ForegroundColor DarkYellow
